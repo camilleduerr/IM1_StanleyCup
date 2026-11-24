@@ -1,0 +1,123 @@
+@font-face {
+    font-family: "Kantumruy Pro"
+    src: url("");
+}
+
+    :root {
+        --color-primary: #801F50;
+        --color-secondary: #EEEEEE;
+        --text-color: #801F50;
+        --text-color-secondary: #EEEEEE;
+        --global-max-width: 1515px;
+    }
+
+    [data-theme="dark"] {
+        --color-primary: #EEEEEE;
+        --color-secondary: #801F50;
+        --text-color: #EEEEEE;
+        --text-color-secondary: #801F50;
+    }
+
+    *{
+        margin: 0;
+        padding: 0;
+    }
+
+body {
+    background-color: var(--color-secondary);
+}
+
+header {
+    background-color: var(--color-primary);
+}
+    .hauptnav {
+
+        display: flex;
+        flex-direction: row;
+        justify-content: flex-end;
+        padding: 20px;
+        gap: 20x;
+        margin: 0 auto;
+
+        ul {
+            background-color: var(--color-primary);
+            list-style-type: none;
+            display: flex;
+            flex-direction: row;
+            justify-content: flex-end;
+            gap: 20px;
+
+            a{
+                color: var(--text-color-secondary);
+            }
+        }
+    }
+
+    .headerbild {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-image: url("../images/Header.png");
+        height: 515px;
+        background-size: cover;
+    }
+
+ main {
+     background-color: var(--color-secondary);
+     h2 {
+         color: var(--text-color);
+     }
+     h3 {
+         color: var(--text-color);
+     }
+
+     section {
+         margin: 40px 0;
+         padding: 40px;
+     }
+    .bucket {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 30px;
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+        article {
+            display: flex;
+            flex-direction: column;
+            align-content: center;
+
+            p {
+                color: var(--text-color);
+            }
+                        }
+     img {
+         width: 100%;
+     }
+        }
+
+ footer {
+     background-color: var(--color-primary);
+     padding: 20px 0;
+
+     .footer-content {
+         display: flex;
+         justify-content: space-between;
+         margin: 0 auto;
+
+         p{
+             color: var(--text-color-secondary);
+         }
+         a {
+             color: var(--text-color-secondary);
+         }
+         #toggle-theme {
+             padding: 0.75rem 1.5rem;
+             font-size: 1rem;
+             border: none;
+             border-radius: 999px;
+             background: var(--color-secondary);
+             color: var(--color-primary);
+         }
+     }
+ }
