@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <link rel="stylesheet" href="css/style.css">
+    <title>StanleyCup</title>
+</head>
+<body data-theme="light">
+    <header>
+
+        <nav class="hauptnav">
+            <h1>Stanley Cup</h1>
+            <ul>
+                <li>
+                    <a href="index.html">Home</a>
+                </li>
+                <li>
+                    <a href="kontakt.html">Kontakt</a>
+                </li>
+                <li>
+                    <a href="aboutme.html">About Me</a>
+                </li>
+            </ul>
+        </nav>
+        <div class="headerbild">
+        </div>
+    </header>
+
+    <main>
+        <form action="">
+            <h1>Kontaktformular</h1>
+            <label for="vorname">Vorname:</label>
+            <input type="text" name="vorname" id="vorname" required placeholder="Max">
+
+            <label for="nachname">Dein Nachname:</label>
+            <input type="text" name="nachname" id="nachname" required placeholder="Muster">
+
+            <label for="email">Deine E-Mail:</label>
+            <input type="email" name="email" id="email" required placeholder="max.muster@beispiel.com">
+
+            <label for="nachricht">Deine Nachricht:</label>
+            <textarea name="nachricht" id="nachricht" cols="30" rows="10" required placeholder="Liebes Team..."></textarea>
+
+            <div class="agb">
+                <label for="agb">Ich akzeptiere die AGB</label>
+                <input type="checkbox" name="agb" id="agb">
+            </div>
+
+            <input type="submit" value="Kontakt aufnehmen">
+
+        </form>
+    </main>
+    <footer>
+        <div class="footer-content">
+            <p>©2026 | Camille Dürr | <a href="impressum.html">Impressum</a></p>
+            <button id="toggle-theme">dark mode</button>
+        </div>
+    </footer>
+    <script src="js/toggle-theme.js"></script>
+</body>
+</html>

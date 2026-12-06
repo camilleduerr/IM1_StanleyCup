@@ -25,6 +25,9 @@
 
 body {
     background-color: var(--color-secondary);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
 }
 
 header {
@@ -37,7 +40,7 @@ header {
         justify-content: space-between;
         align-items: flex-end;
         padding: 20px;
-        gap: 20x;
+        gap: 20px;
         margin: 0 auto;
 
         h1 {
@@ -70,11 +73,13 @@ header {
 
  main {
      background-color: var(--color-secondary);
+     flex: 1;
 
      h2 {
          font-family: "Kantumruy Pro", sans-serif;
          color: var(--text-color);
      }
+
      p {
          font-family: "Kantumruy Pro", sans-serif;
          color: var(--text-color);
@@ -84,26 +89,58 @@ header {
          margin: 40px 0;
          padding: 40px;
      }
-    .bucket {
-        display: grid;
-        grid-template-columns: 1fr 1fr;
-        gap: 30px;
-        max-width: 1200px;
-        margin: 0 auto;
-    }
-        article {
-            display: flex;
-            flex-direction: column;
-            align-content: center;
 
-            p {
-                color: var(--text-color);
-            }
-                        }
+     .bucket {
+         display: grid;
+         grid-template-columns: 1fr 1fr;
+         gap: 30px;
+         max-width: 1200px;
+         margin: 0 auto;
+     }
+
+     article {
+         display: flex;
+         flex-direction: column;
+         align-content: center;
+
+         p {
+             color: var(--text-color);
+         }
+     }
+
      img {
          width: 100%;
      }
-        }
+
+     form {
+         display: flex;
+         flex-direction: column;
+         width: 80%;
+         margin: 30px auto;
+         gap: 10px;
+         font-family: "Kantumruy Pro", sans-serif;
+         color: var(--text-color);
+
+         input{
+             padding: 10px;
+             font-size: 16px;
+             font-family: "Kantumruy Pro", sans-serif;
+         }
+         textarea{
+             padding: 10px;
+             font-size: 16px;
+             font-family: "Kantumruy Pro", sans-serif;
+         }
+         .agb {
+             display: flex;
+             flex-direction: row;
+             align-items: center;
+             gap: 10px;
+         }
+
+     }
+ }
+
 
  footer {
      background-color: var(--color-primary);
@@ -129,5 +166,10 @@ header {
              background: var(--color-secondary);
              color: var(--color-primary);
          }
+     }
+ }
+ @media (max-width: 768px) {
+     header {
+         background-color: var(--color-primary);
      }
  }
