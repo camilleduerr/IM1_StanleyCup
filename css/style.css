@@ -169,7 +169,7 @@ header {
      }
  }
  @media (max-width: 768px) {
-     header {
-         background-color: var(--color-primary);
+     main .bucket {
+         grid-template-columns: 1fr;
      }
  }
